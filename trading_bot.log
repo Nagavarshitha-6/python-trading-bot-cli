@@ -1,0 +1,6 @@
+2026-04-24 11:37:18,295 - INFO - Order placed: {}
+2026-04-24 11:49:28,286 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-04-24 11:53:24,649 - ERROR - API Error: APIError(code=-2014): API-key format invalid.
+2026-04-24 11:53:24,649 - INFO - Mock Order: {'orderId': 149763, 'symbol': 'BTCUSDT', 'side': 'BUY', 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 'market_price'}
+2026-04-24 16:56:45,120 - ERROR - API Error: APIError(code=-2014): API-key format invalid.
+2026-04-24 16:56:45,120 - INFO - Mock Order: {'orderId': 920732, 'symbol': 'BTCUSDT', 'side': 'SELL', 'status': 'NEW', 'executedQty': 0.001, 'avgPrice': 60000.0}
